@@ -1,0 +1,53 @@
+[
+    {
+      "id": 1,
+      "title": "Composition II in Red, Blue, and Yellow",
+      "artist": "Piet Mondrian",
+      "imageUrl": "artwork-1",
+      "yesResponse": "Tape off straight lines and paint with primary colors. The real challenge is balance and harmony.",
+      "noResponse": "Mondrian wasn't just painting squares — he was exploring universal harmony and balance.",
+      "yesPercentage": 78,
+      "noPercentage": 22
+    },
+    {
+      "id": 2,
+      "title": "Black Square",
+      "artist": "Kazimir Malevich",
+      "imageUrl": "artwork-2",
+      "yesResponse": "Paint a black square on a white canvas. Simple, right?",
+      "noResponse": "Malevich's square wasn't just black paint — it was a revolutionary statement about pure form and the end of representational art.",
+      "yesPercentage": 65,
+      "noPercentage": 35
+    },
+    {
+      "id": 3,
+      "title": "Campbell's Soup Cans",
+      "artist": "Andy Warhol",
+      "imageUrl": "artwork-3",
+      "yesResponse": "Buy 32 cans of soup, paint them. Anyone can do that.",
+      "noResponse": "Warhol wasn't just painting soup cans — he was questioning consumer culture and the nature of art in mass production.",
+      "yesPercentage": 82,
+      "noPercentage": 18
+    },
+    {
+      "id": 4,
+      "title": "Number 1, 1950 (Lavender Mist)",
+      "artist": "Jackson Pollock",
+      "imageUrl": "artwork-4",
+      "yesResponse": "Splash paint around randomly. It's just chaos, right?",
+      "noResponse": "Pollock's drip paintings weren't random — they were carefully orchestrated movements that captured energy and emotion.",
+      "yesPercentage": 71,
+      "noPercentage": 29
+    },
+    {
+      "id": 5,
+      "title": "The Physical Impossibility of Death in the Mind of Someone Living",
+      "artist": "Damien Hirst",
+      "imageUrl": "artwork-5",
+      "yesResponse": "Put a shark in formaldehyde. That's not art, that's just... weird.",
+      "noResponse": "Hirst's shark wasn't just a preserved animal — it was a meditation on mortality, fear, and the sublime.",
+      "yesPercentage": 45,
+      "noPercentage": 55
+    }
+  ]
+  
